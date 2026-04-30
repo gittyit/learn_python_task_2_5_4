@@ -1,6 +1,6 @@
 first_name = input('Введите имя пользователя: ')
 
-greeting = 'Утро доброе'
+greeting = 'Привет,'
 
 print(greeting, first_name)
 
